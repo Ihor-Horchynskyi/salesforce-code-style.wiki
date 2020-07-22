@@ -25,7 +25,28 @@ InvoiceTriggerHandler.cls
 InvoiceTriggerHandlerTest.cls
 ```
 
-2.1 Init Order
+2.2 Documentation
+
+As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
+
+A brief and clear explanation of complex logic is a good practice.
+
+Also, as another benefit, when using VS Code, it provides you method, parameters and return type description when using hotkeys or auto-filling which is great.
+
+## 3 Source file structure
+
+3.1 Project structure
+
+Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are store classified by their types and stored in bulk in type-specific folder structure:
+
+![Project structure from VS code screenshot](https://github.com/Ihor-Horchynskyi/salesforce-code-style/blob/master/folder.png)
+
+> Screenshot 3.3. Standard project structure of the source code
+
+When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 3.1.
+
+
+3.2 Init Order
 
 Declaring your class you should follow those sequence:
 
@@ -42,20 +63,12 @@ Declaring your class you should follow those sequence:
 10) Custom exceptions;
 ```
 
-2.3 Documentation
+Initializing variables in the method body should happen as close to the code logic that uses it as close as reasonably possible.
 
-As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
+This order is not the only acceptable. 
+> "What is important is that each class uses some logical order, which its maintainer could explain if asked. For example, new methods are not just habitually added to the end of the class, as that would yield "chronological by date added" ordering, which is not a logical ordering." - [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
-A brief and clear explanation of complex logic is a good practice.
+## 4. Formatting
 
-Also, as another benefit, when using VS Code, it provides you method, parameters and return type description when using hotkeys or auto-filling which is great.
 
-## 3 Source file structure
 
-Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are store classified by their types and stored in bulk in type-specific folder structure:
-
-![Project structure from VS code screenshot](https://github.com/Ihor-Horchynskyi/salesforce-code-style/blob/master/folder.png)
-
-> Screenshot 3.3. Standard project structure of the source code
-
-When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 3.1.
