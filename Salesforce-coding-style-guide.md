@@ -6,7 +6,7 @@ Coding style is not an only aesthetic issue, but it is also a great way to boost
 
 ## 2. Source file basics 
 
-2.1 Class Naming
+### 2.1 Class Naming
 
 Class files should be named with camelCase with the first letter being capital.
 
@@ -25,7 +25,7 @@ InvoiceTriggerHandler.cls
 InvoiceTriggerHandlerTest.cls
 ```
 
-2.2 Documentation
+### 2.2 Documentation
 
 As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
 
@@ -35,7 +35,7 @@ Also, as another benefit, when using VS Code, it provides you method, parameters
 
 ## 3 Source file structure
 
-3.1 Project structure
+### 3.1 Project structure
 
 Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are store classified by their types and stored in bulk in type-specific folder structure:
 
@@ -46,7 +46,7 @@ Considering Salesforce not having acceptable source tracking mechanisms within i
 When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 3.1.
 
 
-3.2 Init Order
+### 3.2 Init Order
 
 Declaring your class you should follow those sequence:
 
@@ -70,5 +70,40 @@ This order is not the only acceptable.
 
 ## 4. Formatting
 
+### 4.1 Braces
 
+Braces are used with `if`, `else`, `for` and `while` statements, even when the body is empty or contains only a single statement.
+
+Braces follow the __Kernighan and Ritchie style__ ("Egyptian brackets") for __nonempty__ blocks and __block-like__ constructs:
+
+- No line break before the opening brace.
+- Line break after the opening brace.
+- Line break before the closing brace.
+- Line break after the closing brace, _only_ if that brace terminates a statement or terminates the body of a method, constructor, or _named_ class. For example, there is _no_ line break after the brace if it is followed by _else_ or a _comma_.
+
+Examples:
+
+```
+return () -> {
+  while (condition()) {
+    method();
+  }
+};
+
+return new MyClass() {
+  public void method() {
+    if (condition()) {
+      try {
+        something();
+      } catch (Exception) {
+        recover();
+      }
+    } else if (otherCondition()) {
+      somethingElse();
+    } else {
+      lastThing();
+    }
+  }
+};
+```
 
