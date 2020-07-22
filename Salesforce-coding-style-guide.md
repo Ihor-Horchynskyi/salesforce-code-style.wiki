@@ -243,3 +243,16 @@ Parameter names, Local variable names are written in __lowerCamelCase__.
 
 Camel case should be used in a following way:
 
+1) Convert the phrase to plain ASCII and remove any apostrophes. For example, "Müller's algorithm" might become "Muellers algorithm".
+2) Divide this result into words, splitting on spaces and any remaining punctuation (typically hyphens).
+  -Recommended: if any word already has a conventional camel-case appearance in common usage, split this into its constituent parts (e.g., "AdWords" becomes "ad words"). Note that a word such as "iOS" is not really in camel case per se; it defies any convention, so this recommendation does not apply.
+3) Now lowercase everything (including acronyms), then uppercase only the first character of:
+... each word, to yield upper camel case, or
+... each word except the first, to yield lower camel case
+4) Finally, join all the words into a single identifier.
+
+Note that the casing of the original words is almost entirely disregarded. Examples:
+
+| Prose form  | Correct | Incorrect |
+| --- | --- | --- |
+| "XML HTTP request"  | `XmlHttpRequest`  | `XMLHTTPRequest` |
