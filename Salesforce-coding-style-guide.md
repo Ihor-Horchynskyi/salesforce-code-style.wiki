@@ -6,7 +6,7 @@ Coding style is not an only aesthetic issue, but it is also a great way to boost
 
 ## 2. Source file basics 
 
-2.1 Classes
+2.1 Class Naming
 
 Class files should be named with camelCase with the first letter being capital.
 
@@ -25,7 +25,24 @@ InvoiceTriggerHandler.cls
 InvoiceTriggerHandlerTest.cls
 ```
 
-2.2 Documentation
+2.1 Init Order
+
+Declaring your class you should follow those sequence:
+
+```
+1) Static variables;
+2) Non-static variables;
+3) Static init blocks;
+4) Non-static init blocks;
+5) No argument constructor;
+6) constructors with arguments;
+7) Non-static methods;
+8) Static methods;
+9) Inner classes;
+10) Custom exceptions;
+```
+
+2.3 Documentation
 
 As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
 
