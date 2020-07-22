@@ -4,30 +4,20 @@
 
 Coding style is not an only aesthetic issue, but it is also a great way to boost productivity, code readability, and potentially significantly reduce false interpretation of code.
 
-## 2. Source file basics 
+## 2 Structures
 
-### 2.2 Documentation
-
-As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
-
-A brief and clear explanation of complex logic is a good practice.
-
-Also, as another benefit, when using VS Code, it provides you method, parameters and return type description when using hotkeys or auto-filling which is great.
-
-## 3 Source file structure
-
-### 3.1 Project structure
+### 2.1 Project structure
 
 Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are store classified by their types and stored in bulk in type-specific folder structure:
 
 ![Project structure from VS code screenshot](https://github.com/Ihor-Horchynskyi/salesforce-code-style/blob/master/folder.png)
 
-> Screenshot 3.3. Standard project structure of the source code
+> Screenshot 2.1.1 Standard project structure of the source code
 
 When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 3.1.
 
 
-### 3.2 Init Order
+### 2.2 Init Order
 
 Declaring your class you should follow those sequence:
 
@@ -49,11 +39,11 @@ Initializing variables in the method body should happen as close to the code log
 This order is not the only acceptable. 
 > "What is important is that each class uses some logical order, which its maintainer could explain if asked. For example, new methods are not just habitually added to the end of the class, as that would yield "chronological by date added" ordering, which is not a logical ordering." - [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
-## 4. Formatting
+## 3. Formatting
 
-### 4.1 Braces
+### 3.1 Braces
 
-4.1.1 Braces usage
+3.1.1 Braces usage
 Braces are used with `if`, `else`, `for` and `while` statements, even when the body is empty or contains only a single statement.
 
 Braces follow the __Kernighan and Ritchie style__ ("Egyptian brackets") for __nonempty__ blocks and __block-like__ constructs:
@@ -89,7 +79,7 @@ return new MyClass() {
 };
 ```
 
-4.1.2 Empty blocks: may be concise
+3.1.2 Empty blocks: may be concise
 
 An empty block or block-like construct may be in __K & R style__. Alternatively, it may be closed immediately after it is opened, with no characters or line break in between (`{}`), __unless__ it is part of a _multi-block statement_ (one that directly contains multiple blocks: `if/else` or `try/catch/finally`).
 
@@ -109,25 +99,25 @@ Examples:
   } catch (Exception e) {}
 ```
 
-### 4.2 Block indentation: 
+### 3.2 Block indentation: 
 
 Each time a new block or block-like construct is opened, the indent increases by __2 spaces__ or __1 tab__. "Tab"s are more universal in a way that you can customize values of your tab indentation in your IDE.
 When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. 
 
-### 4.3 One statement per line
+### 3.3 One statement per line
 
 Each statement is followed by a line break.
 
-### 4.4 Column limit: 150
+### 3.4 Column limit: 150
 
 Your single line code length should not exceed 150 symbols. Any line that would exceed this limit must be line-wrapped.
 > But this rule may have exceptions like lines where obeying the column limit is not possible i.e. a long URL.
 
-### 4.5 Line-wrapping
+### 3.5 Line-wrapping
 
 There is no comprehensive, deterministic formula showing exactly how to line-wrap in every situation. Very often there are several valid ways to line-wrap the same piece of code.
 
-4.5.1 Where to break
+3.5.1 Where to break
 
 The prime directive of line-wrapping is: prefer to break at a __higher syntactic level__. Also:
 
@@ -143,22 +133,20 @@ The prime directive of line-wrapping is: prefer to break at a __higher syntactic
 
 > Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
 
-4.5.2 Indent continuation lines at least +4 spaces (+2 tabs)
+3.5.2 Indent continuation lines at least +4 spaces (+2 tabs)
 
 When line-wrapping, each line after the first (each continuation line) is indented at least +4 from the original line.
 
 When there are multiple continuation lines, an indentation may be varied beyond +4 as desired. In general, two continuation lines use the same indentation level if and only if they begin with syntactically parallel elements.
 
-### 4.6 Whitespace
+### 3.6 Whitespace
 
-4.6.1 Vertical Whitespace
+3.6.1 Vertical Whitespace
 
 A single blank line always appears:
 
 1. Between consecutive members or initializers of a class: fields, constructors, methods, nested classes, static initializers, and instance initializers.
 Exception: A blank line between two consecutive fields (having no other code between them) is optional. Such blank lines are used as needed to create logical groupings of fields.
-
--Exception: Blank lines between enum constants are covered in Section 4.8.1.
 
 - As required by other sections of this document.
 
@@ -166,7 +154,7 @@ Exception: A blank line between two consecutive fields (having no other code bet
 
 _Multiple_ consecutive blank lines are permitted, but never required (or encouraged).
 
-4.6.2 Horizontal whitespace
+3.6.2 Horizontal whitespace
 Beyond where required by the language or other style rules, and apart from literals, comments and Javadoc, a single ASCII space also appears in the following places __only__.
 
 1) Separating any reserved word, such as `if`, for or `catch`, from an open parenthesis (`(`) that follows it on that line
@@ -188,18 +176,18 @@ but not
 
 This rule is never interpreted as requiring or forbidding additional space at the start or end of a line; it addresses only interior space.
 
-### 4.7 Grouping parentheses: recommended
+### 3.7 Grouping parentheses: recommended
 Optional grouping parentheses are omitted only when author and reviewer agree that there is no reasonable chance the code will be misinterpreted without them, nor would they have made the code easier to read. It is not reasonable to assume that every reader has the entire Java operator precedence table memorized.
 
-## 5 Naming
+## 4 Naming
 
-### 5.1 Rules common to all identifiers
+### 4.1 Rules common to all identifiers
 
 Identifiers use only ASCII letters and digits, and, in a small number of cases noted below, underscores. Thus each valid identifier name is matched by the regular expression `\w+`.
 
 In Google Style, special prefixes or suffixes are not used. For example, these names are not Google Style: `name_`, `mName`, `s_name` and `kName`.
 
-### 5.2 Class names 
+### 4.2 Class names 
 
 Class names are written in __UpperCamelCase__.
 
@@ -218,13 +206,13 @@ InvoiceTriggerHandler.cls
 InvoiceTriggerHandlerTest.cls
 ```
 
-### 5.2 Method names 
+### 4.2 Method names 
 
 Method names are written in __lowerCamelCase__.
 
 Method names are typically verbs or verb phrases. For example, sendMessage or stop.
 
-### 5.3 Constant names 
+### 4.3 Constant names 
 
 Constant names use CONSTANT_CASE: all uppercase letters, with each word separated from the next by a single underscore.
 
@@ -233,13 +221,11 @@ static String nonFinal = "non-final";
 static String FINAL_VARIABLE = "final";
 ```
 
-### 5.4 Other names 
+### 4.4 Other names 
 
 Parameter names, Local variable names are written in __lowerCamelCase__.
 
-### 5.5
-
-## 6 Camel case
+## 5 Camel case
 
 Camel case should be used in a following way:
 
@@ -256,3 +242,68 @@ Note that the casing of the original words is almost entirely disregarded. Examp
 | Prose form  | Correct | Incorrect |
 | --- | --- | --- |
 | "XML HTTP request"  | `XmlHttpRequest`  | `XMLHTTPRequest` |
+| "new customer ID"  | `newCustomerId`  | `newCustomerID` |
+| "inner stopwatch"  | `innerStopwatch`  | `innerStopWatch` |
+| "supports IPv6 on iOS?"  | `supportsIpv6OnIos`  | `supportsIPv6OnIOS` |
+| "YouTube importer"  | `YouTubeImporter` OR `YoutubeImporter`  | |
+
+## 6 Programming Practices
+
+### 6.1 Caught exceptions: not ignored
+
+Except as noted below, it is very rarely correct to do nothing in response to a caught exception. (Typical responses are to log it, or if it is considered "impossible", rethrow it as a _custom error_.)
+
+When it truly is appropriate to take no action whatsoever in a catch block, the reason this is justified is explained in a comment.
+
+```
+try {
+  Integer i = Integer.valueOf(response);
+  return handleNumericResponse(i);
+} catch (TypeException ok) {
+  // it's not numeric; that's fine, just continue
+}
+return handleTextResponse(response);
+```
+
+## 7 Javadoc
+
+As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
+
+A brief and clear explanation of complex logic is a good practice.
+
+Also, as another benefit, when using VS Code, it provides you method, parameters and return type description when using hotkeys or auto-filling which is great.
+
+### 7.1 Formatting
+
+7.1.1 General form
+
+The basic formatting of Javadoc blocks is as seen in this example:
+
+```
+/**
+ * Multiple lines of Javadoc text are written here,
+ * wrapped normally...
+ */
+  public int method(String p1) { ... }
+```
+
+... or in this single-line example:
+
+```
+/** An especially short bit of Javadoc. */
+```
+
+The basic form is always acceptable. The single-line form may be substituted when the entirety of the Javadoc block (including comment markers) can fit on a single line. Note that this only applies when there are no block tags such as @return.
+
+7.1.2 Paragraphs
+One blank line—that is, a line containing only the aligned leading asterisk (`*`)—appears between paragraphs, and before the group of block tags if present. Each paragraph but the first has <p> immediately before the first word, with no space after.
+
+7.1.3 Block tags
+Any of the standard "block tags" that are used appear in the order `@param`, `@return`, `@throws`, `@deprecated`, and these four types never appear with an empty description. When a block tag doesn't fit on a single line, continuation lines are indented four (or more) spaces from the position of the `@`.
+
+### 7.2 The summary fragment
+Each Javadoc block begins with a brief __summary fragment__. This fragment is very important: it is the only part of the text that appears in certain contexts such as class and method indexes.
+
+This is a fragment—a noun phrase or verb phrase, not a complete sentence. It does not begin with A {@code Foo} is a..., or This method returns..., nor does it form a complete imperative sentence like Save the record.. However, the fragment is capitalized and punctuated as if it were a complete sentence.
+
+> Tip: A common mistake is to write simple Javadoc in the form /** @return the customer ID */. This is incorrect, and should be changed to /** Returns the customer ID. */.
