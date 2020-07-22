@@ -72,6 +72,7 @@ This order is not the only acceptable.
 
 ### 4.1 Braces
 
+4.1.1 Braces usage
 Braces are used with `if`, `else`, `for` and `while` statements, even when the body is empty or contains only a single statement.
 
 Braces follow the __Kernighan and Ritchie style__ ("Egyptian brackets") for __nonempty__ blocks and __block-like__ constructs:
@@ -107,3 +108,56 @@ return new MyClass() {
 };
 ```
 
+4.1.2 Empty blocks: may be concise
+
+An empty block or block-like construct may be in __K & R style__. Alternatively, it may be closed immediately after it is opened, with no characters or line break in between (`{}`), __unless__ it is part of a _multi-block statement_ (one that directly contains multiple blocks: `if/else` or `try/catch/finally`).
+
+Examples:
+
+```
+  // This is acceptable
+  void doNothing() {}
+
+  // This is equally acceptable
+  void doNothingElse() {
+  }
+
+  // This is not acceptable: No concise empty blocks in a multi-block statement
+  try {
+    doSomething();
+  } catch (Exception e) {}
+```
+
+4.2 Block indentation: 
+
+Each time a new block or block-like construct is opened, the indent increases by __2 spaces__ or __1 tab__. "Tab"s are more universal in a way that you can customize values of your tab indentation in your IDE.
+When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. 
+
+4.3 One statement per line
+
+Each statement is followed by a line break.
+
+4.4 Column limit: 150
+
+Your single line code length should not exceed 150 symbols. Any line that would exceed this limit must be line-wrapped.
+> But this rule may have exceptions like lines where obeying the column limit is not possible i.e. a long URL.
+
+4.5 Line-wrapping
+
+There is no comprehensive, deterministic formula showing exactly how to line-wrap in every situation. Very often there are several valid ways to line-wrap the same piece of code.
+
+4.5.1 Where to break
+
+The prime directive of line-wrapping is: prefer to break at a __higher syntactic level__. Also:
+
+-When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
+-This also applies to the following "operator-like" symbols:
+  -the dot separator (`.`)
+  -a pipe in a catch block (`catch (FooException | BarException e)`).
+-When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
+  -This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
+-A method or constructor name stays attached to the open parenthesis (`(`) that follows it.
+-A comma (`,`) stays attached to the token that precedes it.
+-A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression.
+
+> Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
