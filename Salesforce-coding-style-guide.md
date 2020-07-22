@@ -12,7 +12,7 @@ Considering Salesforce not having acceptable source tracking mechanisms within i
 
 > Screenshot 2.1.1 Standard project structure of the source code
 
-When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 3.1.
+When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 2.1.1
 
 
 ### 2.2 Init Order
