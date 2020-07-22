@@ -161,3 +161,27 @@ The prime directive of line-wrapping is: prefer to break at a __higher syntactic
 -A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression.
 
 > Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
+
+4.5.2 Indent continuation lines at least +4 spaces (+2 tabs)
+
+When line-wrapping, each line after the first (each continuation line) is indented at least +4 from the original line.
+
+When there are multiple continuation lines, an indentation may be varied beyond +4 as desired. In general, two continuation lines use the same indentation level if and only if they begin with syntactically parallel elements.
+
+4.6 Whitespace
+
+4.6.1 Vertical Whitespace
+
+A single blank line always appears:
+
+1. Between consecutive members or initializers of a class: fields, constructors, methods, nested classes, static initializers, and instance initializers.
+Exception: A blank line between two consecutive fields (having no other code between them) is optional. Such blank lines are used as needed to create logical groupings of fields.
+
+-Exception: Blank lines between enum constants are covered in Section 4.8.1.
+
+- As required by other sections of this document.
+
+2. A single blank line may also appear anywhere it improves readability, for example between statements to organize the code into logical subsections. A blank line before the first member or initializer, or after the last member or initializer of the class, is neither encouraged nor discouraged.
+
+_Multiple_ consecutive blank lines are permitted, but never required (or encouraged).
+
