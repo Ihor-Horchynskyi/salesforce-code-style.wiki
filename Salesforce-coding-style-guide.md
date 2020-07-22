@@ -6,25 +6,6 @@ Coding style is not an only aesthetic issue, but it is also a great way to boost
 
 ## 2. Source file basics 
 
-### 2.1 Class Naming
-
-Class files should be named with camelCase with the first letter being capital.
-
-It is advised to group your code with feature-specific prefixes/namespaces, to keep related classes close to each other where this is reasonable.
-Adding feature specific prefix at the beginning of the class name significantly improves further code structure readability.
-
-It is also advisable to add postfix to a class name when a class implements specific behavior i.e. __Queuable__, __Batches__, or being a __controller__ for UI pages.
-
-Example:
-
-```
-JiraService.cls
-JiraServiceTest.cls
-JiraCustomerRequestQueuable.cls
-InvoiceTriggerHandler.cls
-InvoiceTriggerHandlerTest.cls
-```
-
 ### 2.2 Documentation
 
 As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
@@ -184,4 +165,81 @@ Exception: A blank line between two consecutive fields (having no other code bet
 2. A single blank line may also appear anywhere it improves readability, for example between statements to organize the code into logical subsections. A blank line before the first member or initializer, or after the last member or initializer of the class, is neither encouraged nor discouraged.
 
 _Multiple_ consecutive blank lines are permitted, but never required (or encouraged).
+
+4.6.2 Horizontal whitespace
+Beyond where required by the language or other style rules, and apart from literals, comments and Javadoc, a single ASCII space also appears in the following places __only__.
+
+1) Separating any reserved word, such as `if`, for or `catch`, from an open parenthesis (`(`) that follows it on that line
+2) Separating any reserved word, such as `else` or `catch`, from a closing curly brace (`}`) that precedes it on that line
+3) Before any open curly brace (`{`), with two exceptions:
+  -`@SomeAnnotation({a, b})` (no space is used)
+  -`String[][] x = {{"foo"}};` (no space is required between `{{`, by item 8 below)
+On both sides of any binary or ternary operator. This also applies to the following "operator-like" symbols:  
+  -the pipe for a catch block that handles multiple exceptions: `catch (FooException | BarException e)`
+  -the colon (`:`) in an enhanced `for` ("foreach") statement
+  -the arrow in a lambda expression: `(String str) -> str.length()`
+but not  
+  -the dot separator (`.`), which is written like `object.toString()`
+5) After `,:;` or the closing parenthesis (`)`) of a cast
+6) On both sides of the double slash (`//`) that begins an end-of-line comment. Here, multiple spaces are allowed, but not required.
+7) Between the type and variable of a declaration: `List<String>` list
+8) Optional just inside both braces of an array initializer
+  -1new int[] {5, 6}1 and 1new int[] { 5, 6 }1 are both valid
+
+This rule is never interpreted as requiring or forbidding additional space at the start or end of a line; it addresses only interior space.
+
+### 4.7 Grouping parentheses: recommended
+Optional grouping parentheses are omitted only when author and reviewer agree that there is no reasonable chance the code will be misinterpreted without them, nor would they have made the code easier to read. It is not reasonable to assume that every reader has the entire Java operator precedence table memorized.
+
+## 5 Naming
+
+### 5.1 Rules common to all identifiers
+
+Identifiers use only ASCII letters and digits, and, in a small number of cases noted below, underscores. Thus each valid identifier name is matched by the regular expression `\w+`.
+
+In Google Style, special prefixes or suffixes are not used. For example, these names are not Google Style: `name_`, `mName`, `s_name` and `kName`.
+
+### 5.2 Class names 
+
+Class names are written in __UpperCamelCase__.
+
+It is advised to group your code with feature-specific prefixes/namespaces, to keep related classes close to each other where this is reasonable.
+Adding feature specific prefix at the beginning of the class name significantly improves further code structure readability.
+
+It is also advisable to add postfix to a class name when a class implements specific behavior i.e. __Queuable__, __Batches__, or being a __controller__ for UI pages.
+
+Example:
+
+```
+JiraService.cls
+JiraServiceTest.cls
+JiraCustomerRequestQueuable.cls
+InvoiceTriggerHandler.cls
+InvoiceTriggerHandlerTest.cls
+```
+
+### 5.2 Method names 
+
+Method names are written in __lowerCamelCase__.
+
+Method names are typically verbs or verb phrases. For example, sendMessage or stop.
+
+### 5.3 Constant names 
+
+Constant names use CONSTANT_CASE: all uppercase letters, with each word separated from the next by a single underscore.
+
+```
+static String nonFinal = "non-final";
+static String FINAL_VARIABLE = "final";
+```
+
+### 5.4 Other names 
+
+Parameter names, Local variable names are written in __lowerCamelCase__.
+
+### 5.5
+
+## 6 Camel case
+
+Camel case should be used in a following way:
 
