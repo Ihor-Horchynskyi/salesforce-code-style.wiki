@@ -8,7 +8,7 @@ Coding style is not an only aesthetic issue, but it is also a great way to boost
 
 ### 2.1 Project structure
 
-Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are store classified by their types and stored in bulk in type-specific folder structure:
+Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are stored in bulk in type-specific folder structure:
 
 ![Project structure from VS code screenshot](https://github.com/Ihor-Horchynskyi/salesforce-code-style/blob/master/folder.png)
 
