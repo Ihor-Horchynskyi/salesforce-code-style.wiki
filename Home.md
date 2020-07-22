@@ -1,0 +1,44 @@
+# Salesforce coding style guide
+
+## 1. Introduction
+
+Coding style is not an only aesthetic issue, but it is also a great way to boost productivity, code readability, and potentially significantly reduce false interpretation of code.
+
+## 2. Source file basics 
+
+2.1 Classes
+
+Class files should be named with camelCase with the first letter being capital.
+
+It is advised to group your code with feature-specific prefixes/namespaces, to keep related classes close to each other where this is reasonable.
+Adding feature specific prefix at the beginning of the class name significantly improves further code structure readability.
+
+It is also advisable to add postfix to a class name when a class implements specific behavior i.e. __Queuable__, __Batches__, or being a __controller__ for UI pages.
+
+Example:
+
+```
+JiraService.cls
+JiraServiceTest.cls
+JiraCustomerRequestQueuable.cls
+InvoiceTriggerHandler.cls
+InvoiceTriggerHandlerTest.cls
+```
+
+2.2 Documentation
+
+As it is said: "Well written code can introduce itself better than any documentation describing it". Even though, sometimes it is a great way to reduce studying codebase for newbies or even for future yourself explaining what was going on in this project. 
+
+A brief and clear explanation of complex logic is a good practice.
+
+Also, as another benefit, when using VS Code, it provides you method, parameters and return type description when using hotkeys or auto-filling which is great.
+
+## 3 Source file structure
+
+Considering Salesforce not having acceptable source tracking mechanisms within itself, all the files are store classified by their types and stored in bulk in type-specific folder structure:
+
+![Project structure from VS code screenshot](https://github.com/Ihor-Horchynskyi/salesforce-code-style/blob/master/folder.png)
+
+> Screenshot 3.3. Standard project structure of the source code
+
+When working in scratch orgs it is possible to create your own folder structure within existing ones, grouping our feature-specific classes in folders. But you should be aware of the fact that deploying such code to sandbox or production will eventually save all the files in plain standard bulk type-specific folders as on screenshot 3.1.
