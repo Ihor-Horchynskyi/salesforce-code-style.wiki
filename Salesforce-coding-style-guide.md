@@ -1,4 +1,4 @@
-## 1. Introduction
+## 1 Introduction
 
 Coding style is not an only aesthetic issue, but it is also a great way to boost productivity, code readability, and potentially significantly reduce false interpretation of code.
 
