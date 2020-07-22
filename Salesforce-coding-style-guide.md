@@ -128,21 +128,21 @@ Examples:
   } catch (Exception e) {}
 ```
 
-4.2 Block indentation: 
+### 4.2 Block indentation: 
 
 Each time a new block or block-like construct is opened, the indent increases by __2 spaces__ or __1 tab__. "Tab"s are more universal in a way that you can customize values of your tab indentation in your IDE.
 When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. 
 
-4.3 One statement per line
+### 4.3 One statement per line
 
 Each statement is followed by a line break.
 
-4.4 Column limit: 150
+### 4.4 Column limit: 150
 
 Your single line code length should not exceed 150 symbols. Any line that would exceed this limit must be line-wrapped.
 > But this rule may have exceptions like lines where obeying the column limit is not possible i.e. a long URL.
 
-4.5 Line-wrapping
+### 4.5 Line-wrapping
 
 There is no comprehensive, deterministic formula showing exactly how to line-wrap in every situation. Very often there are several valid ways to line-wrap the same piece of code.
 
@@ -168,7 +168,7 @@ When line-wrapping, each line after the first (each continuation line) is indent
 
 When there are multiple continuation lines, an indentation may be varied beyond +4 as desired. In general, two continuation lines use the same indentation level if and only if they begin with syntactically parallel elements.
 
-4.6 Whitespace
+### 4.6 Whitespace
 
 4.6.1 Vertical Whitespace
 
