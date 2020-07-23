@@ -5,4 +5,4 @@ Welcome to the salesforce-code-style wiki!
 
 ### -  [Useful pluigs for VS Code](https://github.com/Ihor-Horchynskyi/salesforce-code-style/wiki/Useful-pluigs-for-VS-Code)
 
-### -  [Useful pluigs for VS Code](https://github.com/Ihor-Horchynskyi/salesforce-code-style/wiki/Useful-Tools)
+### -  [Useful tools](https://github.com/Ihor-Horchynskyi/salesforce-code-style/wiki/Useful-Tools)
