@@ -22,7 +22,7 @@ This extension allows matching brackets to be identified with colors. The user c
 Formats your code using [uncrustify](https://github.com/uncrustify/uncrustify).
 Apex, while not officially supported by uncrustify, is also partially supported by the extension and will be formatted as if it was Java.
 Current config can be found here:
-> https://github.com/Ihor-Horchynskyi/salesforce-code-style/tree/master/Uncrustify
+> [Link](https://github.com/Ihor-Horchynskyi/salesforce-code-style/tree/master/Uncrustify)
 
 [Uncrustify Link](https://marketplace.visualstudio.com/items?itemName=LaurentTreguier.uncrustify)
 
