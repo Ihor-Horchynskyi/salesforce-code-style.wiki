@@ -21,4 +21,4 @@ http://www.jsonschema2pojo.org/ - site to transform JSON object into POJO.
 
 ## Text Compare 
 
-https://text-compare.com/ - site to compare two texts, highlighting the difference.
+https://text-compare.com/ - site to compare two text blocks, highlighting the difference.
