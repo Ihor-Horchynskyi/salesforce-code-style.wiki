@@ -208,9 +208,13 @@ InvoiceTriggerHandlerTest.cls
 
 Method names are written in __lowerCamelCase__.
 
-Method names are typically verbs or verb phrases. For example, sendMessage or stop.
+Method names are typically verbs or verb phrases. For example, `sendMessage` or `stop`.
 
-### 4.3 Constant names 
+### 4.3 sObjectNames
+
+It is advised to write `sObject` API names and its fields' API names with __UpperCamelCase__.
+
+### 4.4 Constant names 
 
 Constant names use CONSTANT_CASE: all uppercase letters, with each word separated from the next by a single underscore.
 
@@ -219,7 +223,7 @@ static String nonFinal = "non-final";
 static String FINAL_VARIABLE = "final";
 ```
 
-### 4.4 Other names 
+### 4.5 Other names 
 
 Parameter names, Local variable names are written in __lowerCamelCase__.
 
