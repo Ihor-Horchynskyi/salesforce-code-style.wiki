@@ -163,6 +163,7 @@ Beyond where required by the language or other style rules, and apart from liter
 3) Before any open curly brace (`{`), with two exceptions:
   -`@SomeAnnotation({a, b})` (no space is used)
   -`String[][] x = {{"foo"}};` (no space is required between `{{`, by item 8 below)
+
 On both sides of any binary or ternary operator. This also applies to the following "operator-like" symbols:  
   -the pipe for a catch block that handles multiple exceptions: `catch (FooException | BarException e)`
   -the colon (`:`) in an enhanced `for` ("foreach") statement
