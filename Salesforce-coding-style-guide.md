@@ -124,8 +124,8 @@ The prime directive of line-wrapping is: prefer to break at a __higher syntactic
 
 1) When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
 2) This also applies to the following "operator-like" symbols:
- > the dot separator (`.`)
- > a pipe in a catch block (`catch (FooException | BarException e)`).
+ -the dot separator (`.`)
+ -a pipe in a catch block (`catch (FooException | BarException e)`).
 3) When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
   -This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
 4) A method or constructor name stays attached to the open parenthesis (`(`) that follows it.
