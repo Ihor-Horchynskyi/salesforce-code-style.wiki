@@ -122,20 +122,15 @@ There is no comprehensive, deterministic formula showing exactly how to line-wra
 
 The prime directive of line-wrapping is: prefer to break at a __higher syntactic level__. Also:
 
--When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
-
--This also applies to the following "operator-like" symbols:
-  >the dot separator (`.`)
-  >a pipe in a catch block (`catch (FooException | BarException e)`).
-
--When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
+1) When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
+2) This also applies to the following "operator-like" symbols:
+  a) the dot separator (`.`)
+  b) a pipe in a catch block (`catch (FooException | BarException e)`).
+3) When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
   -This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
-
--A method or constructor name stays attached to the open parenthesis (`(`) that follows it.
-
--A comma (`,`) stays attached to the token that precedes it.
-
--A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression.
+4) A method or constructor name stays attached to the open parenthesis (`(`) that follows it.
+5) A comma (`,`) stays attached to the token that precedes it.
+6) A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression.
 
 > Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
 
@@ -154,9 +149,9 @@ A single blank line always appears:
 1. Between consecutive members or initializers of a class: fields, constructors, methods, nested classes, static initializers, and instance initializers.
 Exception: A blank line between two consecutive fields (having no other code between them) is optional. Such blank lines are used as needed to create logical groupings of fields.
 
-- As required by other sections of this document.
+2. As required by other sections of this document.
 
-2. A single blank line may also appear anywhere it improves readability, for example between statements to organize the code into logical subsections. A blank line before the first member or initializer, or after the last member or initializer of the class, is neither encouraged nor discouraged.
+3. A single blank line may also appear anywhere it improves readability, for example between statements to organize the code into logical subsections. A blank line before the first member or initializer, or after the last member or initializer of the class, is neither encouraged nor discouraged.
 
 _Multiple_ consecutive blank lines are permitted, but never required (or encouraged).
 
