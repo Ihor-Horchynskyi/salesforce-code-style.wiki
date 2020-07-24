@@ -124,7 +124,9 @@ The prime directive of line-wrapping is: prefer to break at a __higher syntactic
 
 1) When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
 2) This also applies to the following "operator-like" symbols:
+
  -the dot separator (`.`)
+
  -a pipe in a catch block (`catch (FooException | BarException e)`).
 3) When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
   -This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
@@ -161,12 +163,17 @@ Beyond where required by the language or other style rules, and apart from liter
 1) Separating any reserved word, such as `if`, for or `catch`, from an open parenthesis (`(`) that follows it on that line
 2) Separating any reserved word, such as `else` or `catch`, from a closing curly brace (`}`) that precedes it on that line
 3) Before any open curly brace (`{`), with two exceptions:
+
   -`@SomeAnnotation({a, b})` (no space is used)
+
   -`String[][] x = {{"foo"}};` (no space is required between `{{`, by item 8 below)
 
 On both sides of any binary or ternary operator. This also applies to the following "operator-like" symbols:  
+
   -the pipe for a catch block that handles multiple exceptions: `catch (FooException | BarException e)`
+
   -the colon (`:`) in an enhanced `for` ("foreach") statement
+
   -the arrow in a lambda expression: `(String str) -> str.length()`
 but not  
   -the dot separator (`.`), which is written like `object.toString()`
