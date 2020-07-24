@@ -47,8 +47,11 @@ Braces are used with `if`, `else`, `for` and `while` statements, even when the b
 Braces follow the __Kernighan and Ritchie style__ ("Egyptian brackets") for __nonempty__ blocks and __block-like__ constructs:
 
 - No line break before the opening brace.
+
 - Line break after the opening brace.
+
 - Line break before the closing brace.
+
 - Line break after the closing brace, _only_ if that brace terminates a statement or terminates the body of a method, constructor, or _named_ class. For example, there is _no_ line break after the brace if it is followed by _else_ or a _comma_.
 
 Examples:
@@ -120,13 +123,18 @@ There is no comprehensive, deterministic formula showing exactly how to line-wra
 The prime directive of line-wrapping is: prefer to break at a __higher syntactic level__. Also:
 
 -When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
+
 -This also applies to the following "operator-like" symbols:
-  -the dot separator (`.`)
-  -a pipe in a catch block (`catch (FooException | BarException e)`).
+  >the dot separator (`.`)
+  >a pipe in a catch block (`catch (FooException | BarException e)`).
+
 -When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
   -This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
+
 -A method or constructor name stays attached to the open parenthesis (`(`) that follows it.
+
 -A comma (`,`) stays attached to the token that precedes it.
+
 -A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression.
 
 > Note: The primary goal for line wrapping is to have clear code, not necessarily code that fits in the smallest number of lines.
