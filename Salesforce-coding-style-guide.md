@@ -124,12 +124,10 @@ The prime directive of line-wrapping is: prefer to break at a __higher syntactic
 
 1) When a line is broken at a non-assignment operator the break comes before the symbol. (Note that this is not the same practice used in Google style for other languages, such as C++ and JavaScript.)
 2) This also applies to the following "operator-like" symbols:
-
- -the dot separator (`.`)
-
- -a pipe in a catch block (`catch (FooException | BarException e)`).
+    - the dot separator (`.`);
+    - a pipe in a catch block (`catch (FooException | BarException e)`);
 3) When a line is broken at an assignment operator the break typically comes after the symbol, but either way is acceptable.
-  -This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
+    - This also applies to the "assignment-operator-like" colon in an enhanced `for` ("foreach") statement.
 4) A method or constructor name stays attached to the open parenthesis (`(`) that follows it.
 5) A comma (`,`) stays attached to the token that precedes it.
 6) A line is never broken adjacent to the arrow in a lambda, except that a break may come immediately after the arrow if the body of the lambda consists of a single unbraced expression.
@@ -163,25 +161,19 @@ Beyond where required by the language or other style rules, and apart from liter
 1) Separating any reserved word, such as `if`, for or `catch`, from an open parenthesis (`(`) that follows it on that line
 2) Separating any reserved word, such as `else` or `catch`, from a closing curly brace (`}`) that precedes it on that line
 3) Before any open curly brace (`{`), with two exceptions:
-
-  -`@SomeAnnotation({a, b})` (no space is used)
-
-  -`String[][] x = {{"foo"}};` (no space is required between `{{`, by item 8 below)
-
-On both sides of any binary or ternary operator. This also applies to the following "operator-like" symbols:  
-
-  -the pipe for a catch block that handles multiple exceptions: `catch (FooException | BarException e)`
-
-  -the colon (`:`) in an enhanced `for` ("foreach") statement
-
-  -the arrow in a lambda expression: `(String str) -> str.length()`
-but not  
-  -the dot separator (`.`), which is written like `object.toString()`
+         * `@SomeAnnotation({a, b})` (no space is used);
+         * `String[][] x = {{"foo"}};` (no space is required between `{{`, by item 8 below);
+    * On both sides of any binary or ternary operator. This also applies to the following "operator-like" symbols:  
+         * the pipe for a catch block that handles multiple exceptions: `catch (FooException | BarException e)`;
+         * the colon (`:`) in an enhanced `for` ("foreach") statement;
+         * the arrow in a lambda expression: `(String str) -> str.length()`;
+    * but not  
+         * the dot separator (`.`), which is written like `object.toString()`
 5) After `,:;` or the closing parenthesis (`)`) of a cast
 6) On both sides of the double slash (`//`) that begins an end-of-line comment. Here, multiple spaces are allowed, but not required.
 7) Between the type and variable of a declaration: `List<String>` list
 8) Optional just inside both braces of an array initializer
-  -1new int[] {5, 6}1 and 1new int[] { 5, 6 }1 are both valid
+    - `new int[] {5, 6}` and `new int[] { 5, 6 }` are both valid
 
 This rule is never interpreted as requiring or forbidding additional space at the start or end of a line; it addresses only interior space.
 
@@ -244,10 +236,10 @@ Camel case should be used in a following way:
 
 1) Convert the phrase to plain ASCII and remove any apostrophes. For example, "Müller's algorithm" might become "Muellers algorithm".
 2) Divide this result into words, splitting on spaces and any remaining punctuation (typically hyphens).
-  -Recommended: if any word already has a conventional camel-case appearance in common usage, split this into its constituent parts (e.g., "AdWords" becomes "ad words"). Note that a word such as "iOS" is not really in camel case per se; it defies any convention, so this recommendation does not apply.
+    - Recommended: if any word already has a conventional camel-case appearance in common usage, split this into its constituent parts (e.g., "AdWords" becomes "ad words"). Note that a word such as "iOS" is not really in camel case per se; it defies any convention, so this recommendation does not apply.
 3) Now lowercase everything (including acronyms), then uppercase only the first character of:
-... each word, to yield upper camel case, or
-... each word except the first, to yield lower camel case
+    - ... each word, to yield upper camel case, or
+    - ... each word except the first, to yield lower camel case
 4) Finally, join all the words into a single identifier.
 
 Note that the casing of the original words is almost entirely disregarded. Examples:
