@@ -67,3 +67,9 @@ Synchronize Settings, Snippets, Themes, File Icons, Launch, Keybindings, Workspa
 Port of IntelliJ IDEA key bindings for VS Code. Includes keymaps for popular JetBrains products like IntelliJ Ultimate, WebStorm, PyCharm, PHP Storm, etc.
 
 [IntelliJ IDEA Keybindings Link](https://marketplace.visualstudio.com/items?itemName=k--kato.intellij-idea-keybindings)
+
+## Surround
+
+A simple yet powerful extension to add wrapper templates around your code blocks. Supports custom code templates.
+
+[Surround Link](https://marketplace.visualstudio.com/items?itemName=yatki.vscode-surround)
