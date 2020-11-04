@@ -91,3 +91,9 @@ ErrorLens turbo-charges language diagnostic features by making diagnostics stand
 This extension shows a summary of the code coverage for all APEX classes in the current project. The extension relies on the official Salesforce Extensions test runner which creates the necessary files used to show the code coverage.
 
 [Apex Code Coverage Visualizer Link](https://marketplace.visualstudio.com/items?itemName=modicatech.apex-code-coverage-visualizer)
+
+## Indenticator
+
+Visually highlights the current indent depth.
+
+[Indenticator Link](https://marketplace.visualstudio.com/items?itemName=SirTori.indenticator)
