@@ -106,3 +106,9 @@ This extension shows a summary of the code coverage for all APEX classes in the 
 Visually highlights the current indent depth.
 
 [Indenticator Link](https://marketplace.visualstudio.com/items?itemName=SirTori.indenticator)
+
+## Apex Javadoc
+
+Stubs a Javadoc Comment for a Salesforce Apex method based on the parameters.
+
+[Apex Javadoc Link](https://marketplace.visualstudio.com/items?itemName=btamburrino.apex-javadoc)
