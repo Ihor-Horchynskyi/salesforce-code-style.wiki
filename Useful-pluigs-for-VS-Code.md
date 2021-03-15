@@ -23,6 +23,15 @@ Formats your code using [uncrustify](https://github.com/uncrustify/uncrustify).
 Apex, while not officially supported by uncrustify, is also partially supported by the extension and will be formatted as if it was Java.
 Current config can be found here: [Link](https://github.com/Ihor-Horchynskyi/salesforce-code-style/tree/master/Uncrustify)
 
+P.S. Important note. Don't forget to download the Uncrustify config file ([Link](https://github.com/Ihor-Horchynskyi/salesforce-code-style/tree/master/Uncrustify)) and you should also add the following line to a "settings.json" file of VS Code:
+
+```
+"uncrustify.langOverrides": {
+     "apex": "JAVA",
+     "apex-anon": "JAVA"
+ },
+```
+
 [Uncrustify Link](https://marketplace.visualstudio.com/items?itemName=LaurentTreguier.uncrustify)
 
 ## Apex PMD
